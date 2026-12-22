@@ -1,9 +1,10 @@
 {
   "name": "company_migration",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "check": "node --check server.js && node --check config/db.js && node --check models/CompanyAI.js && node --check models/CompanyMigrated.js"
   },
   "keywords": [],
   "author": "",
@@ -15,5 +16,8 @@
     "express": "^4.21.2",
     "mongodb": "^6.15.0",
     "mongoose": "^8.13.1"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
