@@ -1,5 +1,7 @@
 # CRM24
 
+[![CI](https://github.com/geemalfernando/Crm24/actions/workflows/ci.yml/badge.svg)](https://github.com/geemalfernando/Crm24/actions/workflows/ci.yml)
+
 CRM24 is a small REST API for reviewing company records and migrating selected companies into a separate MongoDB collection. It is built with Node.js, Express, and Mongoose.
 
 ## Features
@@ -32,6 +34,7 @@ CRM24/
         ├── models/
         │   ├── CompanyAI.js
         │   └── CompanyMigrated.js
+        ├── .env.example
         ├── package.json
         └── server.js
 ```
@@ -59,7 +62,7 @@ Install the following before running the project:
    npm install
    ```
 
-3. Create a `.env` file inside `Crm24/company_migration`:
+3. Copy `.env.example` to `.env` inside `Crm24/company_migration` and fill in your values:
 
    ```env
    MONGO_URI=mongodb://127.0.0.1:27017/crm24
@@ -71,7 +74,7 @@ Install the following before running the project:
 4. Start the API:
 
    ```bash
-   node server.js
+   npm start
    ```
 
 5. Confirm that it is running:
